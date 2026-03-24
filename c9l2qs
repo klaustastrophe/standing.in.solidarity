@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Solidarity & Love</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(135deg, #e0f2fe, #f8fbff);
+  color: #1e3a5f;
+  overflow-x: hidden;
+}
+
+/* Floating hearts */
+.heart {
+  position: fixed;
+  bottom: -20px;
+  font-size: 20px;
+  animation: floatUp 8s linear infinite;
+  opacity: 0.6;
+}
+
+@keyframes floatUp {
+  0% {transform: translateY(0);}
+  100% {transform: translateY(-110vh);}
+}
+
+/* Sections */
+section {
+  min-height: 100vh;
+  padding: 40px 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.card {
+  background: rgba(255,255,255,0.7);
+  padding: 25px;
+  border-radius: 20px;
+  max-width: 800px;
+  box-shadow: 0 0 20px rgba(125,211,252,0.5);
+  backdrop-filter: blur(10px);
+  animation: fadeIn 1.5s ease;
+}
+
+@keyframes fadeIn {
+  from {opacity: 0; transform: translateY(20px);}
+  to {opacity: 1; transform: translateY(0);}
+}
+
+h1 {color: #0284c7;}
+h2 {color: #0369a1;}
+
+button {
+  margin-top: 20px;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 20px;
+  background: #7dd3fc;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #38bdf8;
+  box-shadow: 0 0 10px #7dd3fc;
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .card {padding: 15px;}
+  h1 {font-size: 1.8em;}
+}
+</style>
+</head>
+
+<body>
+
+<!-- Floating hearts -->
+<script>
+for(let i=0;i<20;i++){
+  let heart=document.createElement("div");
+  heart.className="heart";
+  heart.innerHTML="💙";
+  heart.style.left=Math.random()*100+"vw";
+  heart.style.animationDuration=(5+Math.random()*5)+"s";
+  document.body.appendChild(heart);
+}
+</script>
+
+<section id="home">
+  <div class="card">
+    <h1>Standing in Solidarity</h1>
+    <p>A message of love, dignity, and understanding</p>
+    <button onclick="scrollToSection('info')">Start</button>
+  </div>
+</section>
+
+<section id="info">
+  <div class="card">
+    <h2>What are Homophobia and Transphobia?</h2>
+    <p><strong>Homophobia</strong> is discrimination or fear toward gay individuals.</p>
+    <p><strong>Transphobia</strong> is discrimination or fear toward transgender individuals.</p>
+    <p>These attitudes harm individuals and communities by creating fear, exclusion, and inequality.</p>
+    <button onclick="scrollToSection('why')">Next</button>
+  </div>
+</section>
+
+<section id="why">
+  <div class="card">
+    <h2>Why Do They Exist?</h2>
+    <p>
+      Homophobia and transphobia often come from misunderstanding, misinformation, and fear of what is unfamiliar.
+    </p>
+    <p>
+      They can also develop through cultural influences, lack of education, or misinterpretation of beliefs.
+    </p>
+    <p>
+      At their core, they reflect a lack of empathy—but empathy can be learned and grown.
+    </p>
+    <button onclick="scrollToSection('solidarity')">Next</button>
+  </div>
+</section>
+
+<section id="solidarity">
+  <div class="card">
+    <h2>Solidarity (Catholic Social Teaching)</h2>
+    <p>
+      Solidarity teaches that all people are part of one human family. It calls us to stand with others, especially those who are marginalized or treated unfairly.
+    </p>
+    <p>
+      In Catholic teaching, every person is created in the image and likeness of God. This means that every individual—regardless of identity—has inherent dignity that must be respected.
+    </p>
+    <p>
+      Solidarity is not just a feeling; it is a commitment to action. It means listening, supporting, and advocating for others when they are harmed or excluded.
+    </p>
+    <p>
+      Living in solidarity means choosing love over judgment, understanding over fear, and unity over division.
+    </p>
+    <button onclick="scrollToSection('faith')">Next</button>
+  </div>
+</section>
+
+<section id="faith">
+  <div class="card">
+    <h2>Catholic Perspective</h2>
+    <p>
+      The Catholic faith teaches that love is the foundation of all relationships. Jesus consistently showed compassion to those who were marginalized, rejected, or misunderstood.
+    </p>
+    <p>
+      While different interpretations of scripture exist, the central message of Christianity is clear: love one another as God loves us.
+    </p>
+    <p>
+      The Church calls for respect, compassion, and sensitivity toward all people. This includes rejecting hatred, bullying, and unjust discrimination.
+    </p>
+    <p>
+      Even when discussing sin, Catholic teaching emphasizes mercy, dignity, and care—not judgment or harm.
+    </p>
+    <p>
+      Ultimately, faith invites us to reflect God’s love in how we treat others.
+    </p>
+    <button onclick="scrollToSection('donate')">Next</button>
+  </div>
+</section>
+
+<section id="donate">
+  <div class="card">
+    <h2>Support & Donate</h2>
+
+    <p><strong>The Trevor Project</strong> provides crisis support and suicide prevention services for LGBTQ youth.</p>
+    <p>Donating helps save lives by giving young people access to immediate help and safe spaces.</p>
+    <a href="https://www.thetrevorproject.org/donate/" target="_blank">
+      <button>Donate to Trevor Project</button>
+    </a>
+
+    <br><br>
+
+    <p><strong>Human Rights Campaign</strong> works to protect equality and fight discrimination.</p>
+    <p>Donations help create laws and systems that ensure fairness and safety for all people.</p>
+    <a href="https://www.hrc.org/resources/ways-to-give" target="_blank">
+      <button>Donate to HRC</button>
+    </a>
+
+  </div>
+</section>
+
+<script>
+function scrollToSection(id){
+  document.getElementById(id).scrollIntoView({behavior:'smooth'});
+}
+</script>
+
+</body>
+</html>
